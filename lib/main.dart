@@ -25,7 +25,7 @@ class MyApp extends StatelessWidget {
           centerTitle: true,
           title: 
           Text('Pandora Security Manager',style: TextStyle(color: Color.fromARGB(255, 255, 255, 255)),),
-          backgroundColor: Color.fromARGB(255, 255, 0, 0),
+          backgroundColor: Color.fromARGB(255, 38, 0, 255),
           
         ),
         
